@@ -254,7 +254,6 @@ div.main-container {
   }
 }
 
-/* Tablet: 768px – 1023px */
 @media (min-width: 768px) and (max-width: 1023px) {
   .container,
   div.main-container {
@@ -270,7 +269,6 @@ div.main-container {
   }
 }
 
-/* Desktop: 1024px і більше */
 @media (min-width: 1024px) {
   .container,
   div.main-container {
